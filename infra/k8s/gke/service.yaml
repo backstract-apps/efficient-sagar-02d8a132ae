@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: efficient-sagar-02d8a132ae-srv
+  namespace: apps-prod
+spec:
+  selector:
+    app: efficient-sagar-02d8a132ae
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: NodePort
